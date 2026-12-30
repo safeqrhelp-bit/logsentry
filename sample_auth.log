@@ -63,3 +63,7 @@ this is a broken line
 2026-12-25 15:00:20 user=admin ip=192.168.1.99 status=FAILED
 2026-12-25 15:00:30 user=admin ip=192.168.1.99 status=FAILED
 2026-12-25 15:00:40 user=admin ip=192.168.1.99 status=FAILED
+2026-12-25 15:30:00 user=priya ip=192.168.1.77 status=FAILED
+2026-12-25 15:30:15 user=rahul ip=192.168.1.77 status=FAILED
+2026-12-25 15:30:30 user=amit ip=192.168.1.77 status=FAILED
+2026-12-25 15:30:45 user=sneha ip=192.168.1.77 status=FAILED
